@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Understanding the Impact of Technology on Students' Development</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f2027;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    scroll-behavior: smooth;
+  }
+
+  header {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  header nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  nav a {
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  nav a:hover {
+    color: #fff;
+  }
+
+  section {
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+  }
+
+  h1, h2 {
+    color: #00e5ff;
+    text-shadow: 0 0 10px #00e5ff;
+  }
+
+  img {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(0,229,255,0.4);
+  }
+
+  .cta {
+    background: #00e5ff;
+    color: #0f2027;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .cta:hover {
+    background: #fff;
+  }
+
+  footer {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#advocacy">Advocacy</a>
+    <a href="#involved">Get Involved</a>
+    <a href="#resources">Resources</a>
+    <a href="#multimedia">Multimedia</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section id="home">
+  <h1>Understanding the Impact of Technology on Students' Development</h1>
+  <img src="https://images.unsplash.com/photo-1581091012184-5c8b2b6c8b6d" alt="Students with technology">
+  <p>Empowering students to use technology for learning, growth, and connection.</p>
+  <a href="#about" class="cta">Learn More</a>
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="about">
+  <h2>About the Advocacy</h2>
+  <p>This advocacy focuses on raising awareness of how technology shapes students’ academic and personal development. 
+  It aims to promote responsible, effective, and balanced technology use in education.</p>
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Digital learning">
+</section>
+
+<!-- ADVOCACY / ISSUES PAGE -->
+<section id="advocacy">
+  <h2>The Issue We Address</h2>
+  <p><strong>Problem Statement:</strong> Technology plays a major role in students’ education, but overuse can affect attention, focus, and well-being.</p>
+  <p><strong>Statistics:</strong> Studies show that students spend over 6 hours daily on screens, with both positive and negative effects on learning.</p>
+  <p><strong>Impact:</strong> Technology enhances learning opportunities but may reduce social interaction and physical activity.</p>
+  <p><strong>Solutions:</strong> Encourage balanced screen time, digital literacy programs, and tech-free breaks to support healthy development.</p>
+  <img src="https://images.unsplash.com/photo-1584697964154-ef2d1e8b8d07" alt="Student learning with tech">
+</section>
+
+<!-- GET INVOLVED PAGE -->
+<section id="involved">
+  <h2>Get Involved</h2>
+  <p>Be part of our advocacy by taking action today!</p>
+  <ul style="list-style:none; padding:0;">
+    <li>🤝 Volunteer to conduct workshops or seminars on digital wellness.</li>
+    <li>🧠 Join our online community to share insights about tech in education.</li>
+    <li>📝 Sign our petition promoting digital balance programs in schools.</li>
+  </ul>
+  <a href="#" class="cta">Join the Movement</a>
+</section>
+
+<!-- RESOURCES PAGE -->
+<section id="resources">
+  <h2>Resources</h2>
+  <p>Learn more about technology’s impact through these materials.</p>
+  <ul style="list-style:none; padding:0;">
+    <li>📘 <a href="#" style="color:#00e5ff;">Guide: Managing Screen Time</a></li>
+    <li>📗 <a href="#" style="color:#00e5ff;">Article: The Future of E-Learning</a></li>
+    <li>📙 <a href="#" style="color:#00e5ff;">PDF: Responsible Tech Use for Students</a></li>
+  </ul>
+</section>
+
+<!-- MULTIMEDIA PAGE -->
+<section id="multimedia">
+  <h2>Multimedia</h2>
+  <p>Explore visuals and videos that showcase our advocacy in action.</p>
+  <video controls width="80%" style="border-radius:15px; box-shadow:0 0 15px rgba(0,229,255,0.5);">
+    <source src="https://cdn.pixabay.com/video/2019/10/01/27694-361689876_large.mp4" type="video/mp4">
+  </video>
+  <p><small>Interview: Students share how technology helps and challenges them.</small></p>
+  <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Students collaboration">
+  <p><small>Action Shot: Students collaborating online during virtual classes.</small></p>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you! Reach out for partnerships or questions.</p>
+  <form style="display:flex; flex-direction:column; align-items:center; gap:10px; max-width:400px; margin:auto;">
+    <input type="text" placeholder="Your Name" style="padding:10px; width:100%; border-radius:10px; border:none;">
+    <input type="email" placeholder="Your Email" style="padding:10px; width:100%; border-radius:10px; border:none;">
+    <textarea placeholder="Your Message" rows="4" style="padding:10px; width:100%; border-radius:10px; border:none;"></textarea>
+    <button type="submit" class="cta">Send Message</button>
+  </form>
+  <p>📞 Public Contact: (02) 1234-5678 | ✉️ info@techadvocacy.org</p>
+  <p>🌐 Follow us: <a href="https://www.facebook.com/" style="color:#00e5ff;">Facebook</a> | <a href="https://www.twitter.com/" style="color:#00e5ff;">Twitter</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Tech Advocacy | For Educational Purposes Only</p>
+</footer>
+
+</body>
+</html>
